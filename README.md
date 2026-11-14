@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/discord-apercu.png" alt="netbox-mcp-rust" width="900"></p>
+
 # nbmcp — NetBox MCP server in Rust
 
 > Fork of [netboxlabs/netbox-mcp-server](https://github.com/netboxlabs/netbox-mcp-server). The original Python server is kept in `src/` and documented in [README-python.md](README-python.md); this README covers the Rust server in `rust/`.
